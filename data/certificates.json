@@ -1,7 +1,28 @@
 
 {
     "certificates": [
-    {
+      {
+        "title": "PostgreSQL for Everybody Specialization",
+        "provider": "Coursera | University of Michigan",
+        "description": "A comprehensive specialization covering PostgreSQL from database fundamentals to advanced topics, including database design, SQL, normalization, JSON handling, indexing, full-text search, and database architecture.",
+        "image": "static/imgs/certifcates_padges/postgres_for_everybody.png",
+        "issueDate": "2026-12-03",
+        "skills": [
+            "PostgreSQL",
+            "SQL",
+            "Database Design",
+            "Relational Databases",
+            "Database Normalization",
+            "JSON",
+            "Database Indexing",
+            "Full-Text Search",
+            "NoSQL Fundamentals"
+        ],
+        "relatedProjects": [],
+        "courseUrl": "https://www.coursera.org/organizations/recoded/specializations/postgresql-for-everybody",
+        "certificateUrl": "https://coursera.org/share/af6bbb2c9d916b43fb07a49e55ed1916"
+      },
+      {
         "title": "Linux Administration",
         "provider": "MaharaTech | ITI Mooca",
         "description": "Linux fundamentals and system administration.",
