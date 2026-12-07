@@ -2,6 +2,14 @@
 {
     "articles": [
         {
+            "title": "ArrayList! LinkedList! Wait a Minute, Who Are You?!",
+            "description": "Explore how ArrayList and LinkedList work under the hood, compare their performance, and discover why the faster choice isn't always what you expect", 
+            "date": "7/12/2026",
+            "tags": ["Java", "Programming", "Data Structure", "Software Development", "Computer Science"],
+            "image": "static/imgs/articles_thumbnails/ArrayList vs. LinkedList.png",
+            "url": "https://medium.com/@ahmedhesham122000/arraylist-linkedlist-wait-a-minute-who-are-you-78a719752191?postPublishedType=initial"
+        },
+        {
             "title": "The Dark Side of HashMap in Java",
             "description": "Explore how Java's HashMap works internally, from hashing and bucket indexing to collision handling, resizing, and treeification.",
             "date": "23/11/2026",
